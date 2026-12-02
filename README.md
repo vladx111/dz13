@@ -18,7 +18,7 @@
 
 ### Блок-схема
 
-![Блок-схема варианта 11](variant11_flow(1).png)
+![Блок-схема варианта 11](variant11_flow (1).png)
 
 Исходный файл блок-схемы для редактирования в draw.io: [variant11_flow.drawio](variant11_flow.drawio).
 
